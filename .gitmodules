@@ -1,12 +1,12 @@
 [submodule "bsp"]
 	path = bsp
-	url = https://github.com/vsnrain/allwinner-bsp.git
+	url = git@github.com:vsnrain/allwinner-bsp.git
 	branch = cubie-aiot-v1.4.8
 [submodule "device-a733"]
 	path = device-a733
-	url = https://github.com/vsnrain/allwinner-device.git
+	url = git@github.com:vsnrain/allwinner-device.git
 	branch = device-a733-v1.4.8
 [submodule "src"]
 	path = src
-	url = https://github.com/vsnrain/kernel.git
+	url = git@github.com:vsnrain/kernel.git
 	branch = allwinner-aiot-linux-6.6
